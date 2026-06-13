@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_2" data-name="Layer 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1126.2 827.38">
+  <defs>
+    <style>
+      .cls-1 {
+        font-family: LucidaSans-TypewriterBoldOblique, 'Lucida Sans Typewriter';
+        font-size: 266.22px;
+        font-style: italic;
+        font-weight: 700;
+      }
+
+      .cls-1, .cls-2 {
+        fill: #f2f5fb;
+      }
+
+      .cls-3 {
+        fill: #043a78;
+      }
+
+      .cls-4 {
+        fill: #193c72;
+        font-family: SansSerifCollection, 'Sans Serif Collection';
+        font-size: 72.99px;
+      }
+    </style>
+  </defs>
+  <g id="Layer_1-2" data-name="Layer 1">
+    <g>
+      <g>
+        <rect class="cls-3" x="69.82" y="0" width="972.22" height="620.41" rx="85.32" ry="85.32"/>
+        <g>
+          <g>
+            <path class="cls-2" d="M193.9,131.73h124.42v409.23h-11.17c-62.51,0-113.26-50.75-113.26-113.26V131.73h0Z"/>
+            <rect class="cls-2" x="282.71" y="218.05" width="121.76" height="86.32"/>
+            <rect class="cls-2" x="307" y="448.24" width="97.47" height="92.72"/>
+          </g>
+          <g>
+            <path class="cls-2" d="M707.39,131.73h124.42v423.06h-11.17c-62.51,0-113.26-50.75-113.26-113.26V131.73h0Z"/>
+            <rect class="cls-2" x="796.2" y="220.97" width="121.76" height="89.24"/>
+            <rect class="cls-2" x="820.49" y="458.94" width="97.47" height="95.85"/>
+          </g>
+          <text class="cls-1" transform="translate(423.07 550) scale(1.4 1)"><tspan x="0" y="0">&amp;</tspan></text>
+        </g>
+      </g>
+      <rect class="cls-2" y="593.58" width="1126.2" height="169.09" rx="38.28" ry="38.28"/>
+      <text class="cls-4" transform="translate(73.33 699.28) scale(1.54 1)"><tspan x="0" y="0">CHILDRENSWEAR</tspan></text>
+    </g>
+  </g>
+</svg>

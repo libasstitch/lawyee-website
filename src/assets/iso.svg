@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_2" data-name="Layer 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160.47 160.47">
+  <defs>
+    <style>
+      .cls-1, .cls-2, .cls-3, .cls-4 {
+        stroke: #517ad9;
+        stroke-linecap: round;
+        stroke-miterlimit: 10;
+      }
+
+      .cls-1, .cls-4 {
+        fill: none;
+      }
+
+      .cls-2, .cls-3 {
+        fill: #fff;
+      }
+
+      .cls-3, .cls-4 {
+        stroke-width: 3px;
+      }
+
+      .cls-5 {
+        font-family: Chivo-Bold, 'Chivo Bold';
+        font-size: 27.75px;
+        font-weight: 700;
+      }
+
+      .cls-5, .cls-6 {
+        fill: #517ad9;
+      }
+
+      .cls-7 {
+        fill: #1d1d1b;
+        font-family: WorkSans-Medium, 'WorkSans Medium';
+        font-size: 11.46px;
+        font-weight: 500;
+      }
+    </style>
+  </defs>
+  <g id="OBJECTS">
+    <g>
+      <g>
+        <circle class="cls-3" cx="80.23" cy="80.23" r="78.73" transform="translate(-33.23 80.23) rotate(-45)"/>
+        <text class="cls-7" transform="translate(38.32 36.42) rotate(-43.42)"><tspan x="0" y="0">C</tspan></text>
+        <text class="cls-7" transform="translate(44.81 30.61) rotate(-36.96)"><tspan x="0" y="0"> </tspan></text>
+        <text class="cls-7" transform="translate(48.44 27.91) rotate(-30.89)"><tspan x="0" y="0">e</tspan></text>
+        <text class="cls-7" transform="translate(55.25 24.06) rotate(-24.81)"><tspan x="0" y="0"> </tspan></text>
+        <text class="cls-7" transform="translate(59.39 22.22) rotate(-19.67)"><tspan x="0" y="0">r</tspan></text>
+        <text class="cls-7" transform="translate(64.94 20.37) rotate(-14.52)"><tspan x="0" y="0"> </tspan></text>
+        <text class="cls-7" transform="translate(69.37 19.29) rotate(-9.34)"><tspan x="0" y="0">t</tspan></text>
+        <text class="cls-7" transform="translate(75.21 18.46) rotate(-4.22)"><tspan x="0" y="0"> </tspan></text>
+        <text class="cls-7" transform="translate(79.75 18.19) rotate(.93)"><tspan x="0" y="0">i</tspan></text>
+        <text class="cls-7" transform="translate(84.59 18.32) rotate(4.89)"><tspan x="0" y="0"> </tspan></text>
+        <text class="cls-7" transform="translate(89.11 18.78) rotate(9.81)"><tspan x="0" y="0">f</tspan></text>
+        <text class="cls-7" transform="translate(94.49 19.82) rotate(14.78)"><tspan x="0" y="0"> </tspan></text>
+        <text class="cls-7" transform="translate(98.87 21.06) rotate(19.43)"><tspan x="0" y="0">i</tspan></text>
+        <text class="cls-7" transform="translate(103.38 22.75) rotate(24.07)"><tspan x="0" y="0"> </tspan></text>
+        <text class="cls-7" transform="translate(107.5 24.61) rotate(30.16)"><tspan x="0" y="0">e</tspan></text>
+        <text class="cls-7" transform="translate(114.16 28.71) rotate(36.21)"><tspan x="0" y="0"> </tspan></text>
+        <text class="cls-7" transform="translate(117.79 31.37) rotate(42.59)"><tspan x="0" y="0">d</tspan></text>
+        <text class="cls-7" transform="translate(37.38 130.32) rotate(44.79)"><tspan x="0" y="0">C</tspan></text>
+        <text class="cls-7" transform="translate(44.4 136.84) rotate(37.48)"><tspan x="0" y="0"> </tspan></text>
+        <text class="cls-7" transform="translate(48.7 140.06) rotate(30.31)"><tspan x="0" y="0">o</tspan></text>
+        <text class="cls-7" transform="translate(56.81 144.45) rotate(23.1)"><tspan x="0" y="0"> </tspan></text>
+        <text class="cls-7" transform="translate(61.88 146.65) rotate(14.12)"><tspan x="0" y="0">m</tspan></text>
+        <text class="cls-7" transform="translate(74.27 149.22) rotate(5.14)"><tspan x="0" y="0"> </tspan></text>
+        <text class="cls-7" transform="translate(79.62 149.65) rotate(-2.04)"><tspan x="0" y="0">p</tspan></text>
+        <text class="cls-7" transform="translate(89.04 149) rotate(-9.29)"><tspan x="0" y="0"> </tspan></text>
+        <text class="cls-7" transform="translate(94.29 148.06) rotate(-16.1)"><tspan x="0" y="0">a</tspan></text>
+        <text class="cls-7" transform="translate(102.29 145.47) rotate(-22.9)"><tspan x="0" y="0"> </tspan></text>
+        <text class="cls-7" transform="translate(107.23 143.32) rotate(-30.16)"><tspan x="0" y="0">n</tspan></text>
+        <text class="cls-7" transform="translate(115.1 138.39) rotate(-37.35)"><tspan x="0" y="0"> </tspan></text>
+        <text class="cls-7" transform="translate(119.27 135.11) rotate(-44)"><tspan x="0" y="0">y</tspan></text>
+        <g>
+          <path class="cls-2" d="M127.16,99.88c-7.49,19.24-26.2,32.88-48.09,32.88s-40.44-13.52-47.99-32.63"/>
+          <path class="cls-2" d="M29.57,63.32c6.28-21.4,26.07-37.02,49.5-37.02s43.32,15.71,49.55,37.19"/>
+          <path class="cls-2" d="M50.6,63.44c4.14-15.69,14.67-29.89,27.53-36.84"/>
+          <path class="cls-2" d="M75.82,132.62c-11.32-6.94-20.06-18.6-24.15-32.65"/>
+          <path class="cls-1" d="M107.85,63.54c-4.14-15.69-14.63-29.99-27.5-36.94"/>
+          <path class="cls-1" d="M82.66,132.62c11.32-6.94,20.06-18.6,24.15-32.65"/>
+          <line class="cls-2" x1="79.07" y1="63.33" x2="79.07" y2="26.3"/>
+          <line class="cls-2" x1="78.87" y1="132.57" x2="79.27" y2="100.06"/>
+          <line class="cls-4" x1="4.1" y1="63.73" x2="156.65" y2="63.73"/>
+          <line class="cls-4" x1="155.41" y1="99.48" x2="4.79" y2="99.48"/>
+          <path class="cls-1" d="M106.64,34.64c-7.87,5.32-17.36,8.42-27.57,8.42s-19.7-3.1-27.57-8.42"/>
+          <path class="cls-1" d="M51.5,124.47c7.87-5.32,17.36-8.42,27.57-8.42s19.7,3.1,27.57,8.42"/>
+        </g>
+      </g>
+      <text class="cls-5" transform="translate(29.25 88.33) scale(.91 1)"><tspan x="0" y="0">ISO 9001</tspan></text>
+      <polygon class="cls-6" points="29.25 34.5 30.4 36.83 32.97 37.2 31.11 39.02 31.55 41.58 29.25 40.37 26.95 41.58 27.39 39.02 25.53 37.2 28.1 36.83 29.25 34.5"/>
+      <polygon class="cls-6" points="130.49 34.5 131.64 36.83 134.21 37.2 132.35 39.02 132.79 41.58 130.49 40.37 128.19 41.58 128.63 39.02 126.77 37.2 129.34 36.83 130.49 34.5"/>
+      <polygon class="cls-6" points="29.25 116.97 30.4 119.3 32.97 119.67 31.11 121.48 31.55 124.05 29.25 122.84 26.95 124.05 27.39 121.48 25.53 119.67 28.1 119.3 29.25 116.97"/>
+      <polygon class="cls-6" points="130.49 116.97 131.64 119.3 134.21 119.67 132.35 121.48 132.79 124.05 130.49 122.84 128.19 124.05 128.63 121.48 126.77 119.67 129.34 119.3 130.49 116.97"/>
+    </g>
+  </g>
+</svg>

@@ -15,7 +15,7 @@ import { GiBlackBook, GiFactory, GiClothes } from "react-icons/gi";
 const Navbar = () => {
 
   return (
-    <nav className="w-full border-b border-gray-200 bg-[#e9eefb]">
+    <nav className="sticky top-[48px] z-40 w-full border-b border-gray-200 bg-[#e9eefb]">
       <Container>
         <div className="flex items-center justify-between py-1.5">
 

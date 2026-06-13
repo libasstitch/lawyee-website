@@ -11,7 +11,7 @@ const Topbar = ({ openMenu, setOpenMenu }) => {
   const isOpen = openMenu === "Topbar";
 
   return (
-    <div className="bg-[#f8fafd] border-b-4 border-[#3F6C8E]">
+    <div className="sticky top-0 z-50 bg-[#f8fafd] border-b-4 border-[#3F6C8E]">
       <Container>
 
         {/* ================= DESKTOP HEADER ================= */}

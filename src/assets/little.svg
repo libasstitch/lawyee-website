@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_2" data-name="Layer 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1490.19 552.71">
+  <defs>
+    <style>
+      .cls-1 {
+        letter-spacing: -.04em;
+      }
+
+      .cls-1, .cls-2, .cls-3 {
+        font-family: TimesNewRomanPSMT, 'Times New Roman';
+      }
+
+      .cls-1, .cls-3 {
+        font-size: 179.2px;
+      }
+
+      .cls-4 {
+        fill: #fff;
+        stroke: #000;
+        stroke-miterlimit: 10;
+      }
+
+      .cls-2 {
+        font-size: 150px;
+      }
+
+      .cls-5 {
+        letter-spacing: -.04em;
+      }
+    </style>
+  </defs>
+  <g id="Layer_1-2" data-name="Layer 1">
+    <g>
+      <g>
+        <ellipse class="cls-4" cx="745.09" cy="175.97" rx="278.87" ry="175.47"/>
+        <ellipse class="cls-4" cx="720.38" cy="155.84" rx="254.16" ry="155.34"/>
+      </g>
+      <g>
+        <text class="cls-1" transform="translate(571.25 199.92) scale(1.42 1)"><tspan x="0" y="0">L</tspan></text>
+        <text class="cls-3" transform="translate(713.27 244.44) scale(1.42 1)"><tspan x="0" y="0">B</tspan></text>
+      </g>
+    </g>
+    <text class="cls-2" transform="translate(0 506.71)"><tspan class="cls-5" x="0" y="0">L</tspan><tspan x="86.06" y="0" xml:space="preserve"> i t t l e  B e g i n i n g s</tspan></text>
+  </g>
+</svg>

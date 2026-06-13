@@ -12,8 +12,8 @@ const ImportExport = () => {
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
 
                     {/* Global Map */}
-                    <div className="relative h-[250px] rounded-lg overflow-hidden bg-[#01012c]">
-                        <img src={globalmap} alt="Global Market" className="w-full h-full object-fill" />
+                    <div className="relative h-[250px] rounded-lg overflow-hidden">
+                        <img src={globalmap} alt="Global Market" className="w-full h-full object-cover" />
 
                         <div className="absolute inset-0 bg-black/30 p-4">
 
